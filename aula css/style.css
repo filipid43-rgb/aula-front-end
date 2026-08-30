@@ -1,0 +1,316 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #fafaf9;
+    color: #111111;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+    border-bottom: 1px solid #e5e5e3;
+}
+
+.hero{
+    padding: 100px 40px;
+    text-align: center;
+}
+
+.hero h2{
+   font-size: 48px; 
+}
+
+.hero p{
+    margin-bottom: 32px
+}
+
+.btn{
+    color: #ffffff;
+    background-color: #111111;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.conteudo{
+    display: flex;
+    flex-direction: row-reverse;
+    padding: 40px;
+}
+
+.vagas{
+    width: 100%;
+}
+
+.vagas__header{
+    display: flex;
+    justify-content: space-between;
+}
+
+.vagas__card{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+
+}
+
+.filtros{
+    width: 220px;
+}
+
+.filtros__header{
+    display: flex;
+    justify-content: space-between;
+}
+
+.filtros__itens{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-bottom: 20px;
+}
+
+.filtros__itens p{
+    font-size: 12px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #111111;
+  background-color: #ffffff;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+h1, h2 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  color: #6b6b6b;
+  font-size: 1rem;
+}
+
+/* ---------- Newsletter ---------- */
+.newsletter {
+  background-color: #f3f2ee;
+  padding: 90px 0;
+  text-align: center;
+}
+
+.newsletter h1 {
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+}
+
+.newsletter .subtitle {
+  margin-bottom: 32px;
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  max-width: 460px;
+  margin: 0 auto;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid #d9d7d1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background-color: #ffffff;
+  outline: none;
+}
+
+.newsletter-form input::placeholder {
+  color: #9a9a9a;
+}
+
+.newsletter-form input:focus {
+  border-color: #111111;
+}
+
+.newsletter-form button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  background-color: #111111;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.newsletter-form button:hover {
+  background-color: #2b2b2b;
+}
+
+/* ---------- Testimonials ---------- */
+.testimonials {
+  padding: 90px 0;
+  text-align: center;
+}
+
+.testimonials h2 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.testimonials .subtitle {
+  margin-bottom: 48px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  text-align: left;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #eae8e3;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.quote {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #1a1a1a;
+  margin-bottom: 24px;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+.avatar-orange { background-color: #e8734a; }
+.avatar-blue   { background-color: #6ba3c9; }
+.avatar-green  { background-color: #7a9a5f; }
+
+.author-info {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.85rem;
+}
+
+.author-info strong {
+  font-size: 0.9rem;
+  color: #111111;
+}
+
+.author-info span {
+  color: #8a8a8a;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  border-top: 1px solid #eae8e3;
+  padding: 24px 0;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: #6b6b6b;
+}
+
+.logo-dot {
+  width: 18px;
+  height: 18px;
+  background-color: #111111;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.brand-name {
+  font-weight: 700;
+  color: #111111;
+}
+
+.footer-links {
+  display: flex;
+  gap: 24px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #4a4a4a;
+  font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+  color: #111111;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .newsletter h1 {
+    font-size: 1.8rem;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
